@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="學期手帳" />
+    <link rel="manifest" href="/semester-planner/manifest.webmanifest?v=20260915" crossorigin="use-credentials" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/semester-planner/icons/icon-180.png?v=20260915" />
+    <meta name="theme-color" content="#243349" />
+    <meta
+      name="description"
+      content="以學期週次管理課程、讀書與生活，保留每一週自己的安排。"
+    />
+    <title>學期手帳</title>
+    <link rel="icon" type="image/png" sizes="192x192" href="/semester-planner/icons/icon-192.png?v=20260915" />
+    <link
+      rel="icon"
+      href="/semester-planner/icons/icon.svg"
+    />
+    <link rel="stylesheet" href="/semester-planner/styles.css" />
+    <script type="module" src="/semester-planner/app.js"></script>
+    <script type="module" src="/semester-planner/pwa.js"></script>
+  </head>
+  <body>
+    <div class="install-bar"><span id="connection-status" role="status"></span><button id="install-app" type="button">安裝 App</button></div>
+    <dialog id="install-dialog" aria-labelledby="install-title"><h2 id="install-title">加入主畫面</h2><p>從手機主畫面開啟學期手帳。</p><h3>Android 主畫面小工具（測試版）</h3><p>未來一週待辦、今日及明日行程需另外安裝 Android 8.0 以上的小工具 App，使用同一組帳密登入後按「加入主畫面小工具」。新增事項或編輯每日待辦時勾選要顯示的內容；完成狀態以每日待辦為準。</p><p><a href="/semester-planner/widget-download.html" target="_blank" rel="noopener">下載 Android 小工具 v1.6 APK</a></p><p class="notice">非 Google Play 安裝；尚未完成實體手機驗證。背景更新受省電限制，可手動更新。小工具與網頁版各自登入。</p><h3>Android · Chrome 網頁 App</h3><p>點選「安裝 App」，或開啟 Chrome 的 ⋮ 選單，選擇「安裝應用程式」或「加入主畫面」。</p><h3>iPhone / iPad · Chrome</h3><p>點選網址列旁的「分享」，選擇「加入主畫面」，再點「新增」。若未顯示此選項，請更新 Chrome 或使用 Safari 開啟。</p><p class="notice">登入、讀取與儲存課表需要網路連線。</p><p id="local-install-note" class="notice" hidden>目前為電腦本機預覽。手機安裝需要可連線的 HTTPS 網址；尚未部署。</p><form method="dialog"><button class="primary full">知道了</button></form></dialog>
+    <div id="app"><section class="loading-screen" aria-busy="true"><div class="loading-brand"><img src="/semester-planner/icons/icon-192.png" width="72" height="72" alt=""><span class="loading-orbit" aria-hidden="true"></span></div><h1>學期手帳</h1><p role="status">正在載入你的安排…</p><div class="loading-track" aria-hidden="true"><span></span></div></section></div>
+    <dialog id="editor"></dialog>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
+
